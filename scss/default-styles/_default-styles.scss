@@ -6,9 +6,13 @@ img {
   height: auto;
 }
 
+:root {
+  --bs-body-font-family: 'Vazirmatn', Tahoma, Arial, sans-serif !important;
+}
+
 body {
   direction: rtl;
   margin: 0;
-  font-family: Tahoma, Arial, sans-serif;
+  font-family: 'Vazirmatn', Tahoma, Arial, sans-serif;
 }
 
